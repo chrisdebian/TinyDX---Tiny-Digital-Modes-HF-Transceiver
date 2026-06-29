@@ -107,5 +107,5 @@ The **MODE** switch on the Main board selects FT8 or FT4.
 
 ## What's Next
 
-- [OPERATING.md](OPERATING.md) — connecting TinyDX to WSJT-X, IFTX, and FT8TW
+- [OPERATING.md](OPERATING.md) — connecting TinyDX to WSJT-X, IFTX, FT8TW, and TrailDigi
 - [BUILD.md](BUILD.md) — hardware build guide
