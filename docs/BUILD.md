@@ -45,6 +45,7 @@ Stack order (top to bottom):
 ```
 
 <!-- TODO: photo — assembled stack from the side showing all five layers -->
+![Picture of the 5 PCB Stack](pcb_images/PCB_STACK1.JPG)
 
 ---
 
@@ -61,11 +62,14 @@ Stack order (top to bottom):
 
 ### Hardware (fasteners)
 
-- 4 × M3 spacers, 6 mm length
+- 8 × M3 spacers, 6 mm length
 - 4 × M3 bolts
 - 4 × M3 nuts
 
 <!-- TODO: verify — confirm spacer length and bolt/nut size from a completed build -->
+
+I I added a heatsink to the 74ACT244 thats why I replaced two of the spacers by 10mm versions.
+![detailed sideview](pcb_images/PCB_STACK2.JPG)
 
 ### Through-hole Components to Source Separately
 
@@ -114,7 +118,6 @@ Each SMD board requires three files uploaded to JLCPCB:
 Upload `TinyDX Fabrication Files/GERBER TINY DX COVER.zip` as a standard PCB order
 (no SMT assembly). Order two copies — one for the top and one for the bottom.
 
-<!-- TODO: verify — confirm whether two covers are identical or mirrored -->
 
 ---
 
@@ -143,6 +146,9 @@ Fit the 6-pin 2.54 mm header to the FTDI pads on the Main board. The FTDI header
 is used for all firmware uploads after the initial bootloader has been programmed.
 
 <!-- TODO: photo — Main board with FTDI header fitted, showing pin orientation -->
+Here it depends on the FTDI adapter. If the pin allignment is not fitting,
+you maybe need to crimp some wires for this.
+![This adapter fits](pcb_images/MAIN_FTDI.JPG)
 <!-- TODO: verify — confirm pin 1 orientation from the silkscreen -->
 
 ### 3.2 TX Board — Mini-Circuits transformer and SMA connector
@@ -151,12 +157,11 @@ The Mini-Circuits T2-613-KK81+ transformer is the RF coupling transformer betwee
 the 74ACT244 power amplifier and the low-pass filter. It is a manufactured bifilar
 transformer connected as an auto-transformer.
 
-<!-- TODO: photo — TX board showing transformer and SMA connector locations -->
-<!-- TODO: verify — confirm transformer orientation (pin 1) from silkscreen or schematic -->
+![assembled TX commponend side](pcb_images/TX_T.JPG)
 
 Fit and solder the SMA antenna connector to the antenna edge of the TX board.
 
-<!-- TODO: photo — completed TX board with transformer and SMA soldered -->
+![still not soldered, but placed](pcb_images/TRANSFORMER_SMA.JPG)
 
 ---
 
@@ -214,10 +219,11 @@ Stack the boards and cover plates in order (top to bottom):
 Thread M3 bolts through the corner holes, fit 6 mm spacers between each board,
 and secure with nuts.
 
-<!-- TODO: photo — boards in order before stacking, showing connector alignment -->
+The mat, where the images have been taken has a 10mm x 10mm grid.
+The boards are 60mm by 25mm.
+![Boards from top to Bottom](pcb_images/BOARDS_IN_ORDER.JPG)
+![Set vs build](pcb_images/parts_vs_build.JPG)
 <!-- TODO: photo — assembled unit from the side showing spacers -->
-<!-- TODO: photo — completed TinyDX next to a coin for size reference (as in the blog article) -->
-<!-- TODO: verify — confirm spacer count and placement (inner spacers between boards, or only at corners?) -->
 
 ---
 
